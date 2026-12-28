@@ -1,0 +1,13 @@
+[storage]
+root = "data"
+
+[sources.chutes]
+dataset = "harvardMadsys/chutes_metadata"
+
+[sources.alibaba]
+archive_base_url = "https://tre-clusterdata.oss-cn-hangzhou.aliyuncs.com/cluster-trace-v2026-maas/data/"
+
+[sources.freeinference]
+history_url = "https://openinfra.freeinference.org/api/history"
+history_hours = 2
+poll_minutes = 5
