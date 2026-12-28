@@ -1,0 +1,12 @@
+services:
+  dev:
+    build:
+      context: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    environment:
+      - LAKEHOUSE_CONFIG_PATH
+      - LAKEHOUSE_DATA_DIR
+      - FREEINFERENCE_HISTORY_URL
+      - FREEINFERENCE_POLL_MINUTES

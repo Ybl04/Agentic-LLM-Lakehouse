@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-local data and runtime outputs
+/data/
+/artifacts/
+/results/
+/spark-warehouse/
+/metastore_db/
+/airflow/logs/
+/airflow/airflow.db
+.env.*
+!.env.example
+*.pem
+*.key
